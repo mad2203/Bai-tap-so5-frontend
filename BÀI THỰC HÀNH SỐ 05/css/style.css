@@ -1,0 +1,80 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #f0f0f0; font-family: 'Roboto', sans-serif; display: flex; justify-content: center; padding: 20px; }
+
+.cv-container {
+    width: 800px;
+    min-height: 1130px;
+    background-color: #fff;
+    background-image: url('../images/bg.png');
+    background-size: 100% 100%;
+    position: relative;
+    padding: 2px; 
+}
+
+.main-border {
+    border: 2px solid #ed7d31; 
+    height: 100%;
+    min-height: 1126px;
+    width: 100%;
+}
+
+.header { position: relative; margin-bottom: 30px; }
+
+.orange-banner {
+    background-color: #ed7d31;
+    width: 88%; 
+    height: 110px;
+    margin-left: auto;
+    border-radius: 15px 0 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 250px; 
+    color: white;
+}
+
+.name-box h1 { font-size: 28px; font-weight: 700; margin-bottom: 2px; }
+.name-box p { font-size: 16px; font-weight: 300; text-align: right; }
+
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    margin-top: -60px; 
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 15px;
+    width: 65%;
+    padding-top: 80px;
+}
+
+.info-item { font-size: 13px; font-weight: 500; display: flex; align-items: center; }
+.info-item i { color: #ed7d31; width: 20px; font-size: 15px; }
+
+.avatar-wrapper img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border: 5px solid #ed7d31;
+    border-radius: 12px;
+    background: white;
+}
+
+.cv-content { display: flex; padding: 0 40px; gap: 40px; }
+.column { width: 50%; }
+
+section { margin-bottom: 25px; }
+section h3 { color: #ed7d31; font-size: 18px; font-weight: 700; text-align: center; margin-bottom: 12px; }
+section p { font-size: 13.5px; line-height: 1.6; text-align: justify; }
+
+.skill-row { margin-bottom: 10px; }
+.skill-row p { font-weight: 700; font-size: 13px; margin-bottom: 5px; }
+.dots { display: flex; gap: 6px; }
+.dots span { width: 45px; height: 14px; border: 1.5px solid #ed7d31; border-radius: 10px; }
+.dots span.f { background: #ed7d31; }
+
+.list { list-style: none; font-size: 13.5px; margin-top: 5px; }
+.list li::before { content: "- "; }
